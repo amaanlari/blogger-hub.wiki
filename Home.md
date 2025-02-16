@@ -1,4 +1,4 @@
-# Welcome to the Blogger Hub Wiki
+Thanks for your interest in contributing to the Blogger Hub.
 
 ## Overview
 Blogger Hub is an open-source blogging platform designed to provide a seamless experience for users to create, manage, and interact with blog posts. This wiki serves as a central hub for documentation, setup guides, and contribution guidelines.
