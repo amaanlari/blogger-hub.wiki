@@ -5,14 +5,14 @@ Blogger Hub is an open-source blogging platform designed to provide a seamless e
 
 ## Getting Started
 If you are new to Blogger Hub, start here:
-- [Getting Started with Blogger Hub Backend](./Getting_Started_Blogger_Hub.md)
-- [Running a Spring Boot Application: A Complete Guide](./Running_Spring_Boot_App.md)
+- [Getting Started with Blogger Hub Backend](../Getting-Started)
+- [Running a Spring Boot Application: A Complete Guide](../Running-a-Spring-Boot-Application:-A-Complete-Guide)
 
 ## Contribution Guidelines
 Want to contribute? Check out:
-- [How to Contribute](./How_to_Contribute.md)
-- [Code Formatting and Linting](./Code_Formatting.md)
-- [Issue Tracking and Pull Requests](./Issue_Tracking.md)
+- [How to Contribute](../How-to-Contribute)
+- [Code Formatting and Linting](../Code-Formatting)
+- [Issue Tracking and Pull Requests](../Issue-Tracking-and-Pull-Requests)
 
 ## Support & Community
 
