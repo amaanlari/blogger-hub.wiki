@@ -1,5 +1,3 @@
-# Running a Spring Boot Application: A Complete Guide
-
 ## Overview
 This guide provides step-by-step instructions on handling dependencies and running a Spring Boot application across different development environments, including VS Code, IntelliJ IDEA, and the command line using Maven.
 
