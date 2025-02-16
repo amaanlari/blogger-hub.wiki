@@ -1,5 +1,3 @@
-# Blogger Hub Project Wiki
-
 Welcome to Blogger Hub! This project is a Spring Boot-based blogging platform with MongoDB, Redis, Gmail SMTP, and Cloudinary integration. This guide will help you set up the project and contribute effectively.
 
 
